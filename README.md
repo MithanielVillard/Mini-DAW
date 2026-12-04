@@ -59,3 +59,8 @@ mkdir build && cd build
 cmake ..
 cmake --build . -j 10
 ```
+## Credits
+
+- Mithaniel Villard-Hernandez (Dev)
+- Ethan Gilotin (Dev)
+- Noa Pascal (Dev)
