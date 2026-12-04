@@ -46,3 +46,16 @@ Mini-Daw embeds some built-in audio effect:
   - **VolumeMeter**: Real-time output level analysis and display (dB).
     
   -  **Master Visualizer**: Graphical rendering of the audio signal synchronized with playback for debugging and frequency analysis.
+
+## Building from sources
+
+Mini-Daw uses the [CMake](https://cmake.org/) project generator. Make sure it is installed before compiling the project.
+
+Clone or download the project repository.
+Then, inside the Mini-Daw directory : 
+
+```bash
+mkdir build && cd build
+cmake ..
+cmake --build . -j 10
+```
