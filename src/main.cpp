@@ -22,7 +22,7 @@
 int main(int argc, char *argv[])
 {
 
-    Window window("Noa", 1400, 800);
+    Window window("Mini-Daw", 1400, 800);
 
     ImguiManager::InitImgui(window);
 
